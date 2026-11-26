@@ -1,0 +1,6 @@
+{
+  "name": "HealthCare Plus",
+  "description": "Patient healthcare native app with real-time appointment scheduling, encrypted telehealth video consultations, biometric security, Room offline medical records, medication reminders, and patient feedback.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
